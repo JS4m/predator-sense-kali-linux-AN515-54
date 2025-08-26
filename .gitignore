@@ -1,0 +1,46 @@
+# Build artifacts
+*.o
+*.ko
+*.mod.c
+*.symvers
+*.order
+*.markers
+.tmp_versions/
+Module.symvers
+
+# Backup files
+*.backup
+*.orig
+*.bak
+*~
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+/tmp/
+*.tmp
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Installation directories (when cloned locally)
+Div-Acer-Manager-Max/
+acer-fan-control-install/
+source_code/
+
+# Backup directories
+DAMX_BACKUP_*/
+backups/
+
+# Compiled binaries
+install.sh.run
+quick-install.sh.run

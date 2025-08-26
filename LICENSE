@@ -1,0 +1,38 @@
+GNU GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+
+Copyright (C) 2024 Predator Sense Kali Linux Project Contributors
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+===============================================================================
+
+This project incorporates code from:
+
+1. Div-Acer-Manager-Max (DAMX)
+   Author: Div Sharp
+   Repository: https://github.com/PXDiv/Div-Acer-Manager-Max
+   License: GPL v3
+
+2. Linuwu-Sense Drivers
+   Author: 0x7375646F  
+   Repository: https://github.com/0x7375646F/Linuwu-Sense
+   License: GPL v3
+
+3. Div-Linuwu-Sense Fork
+   Author: Div Sharp
+   Repository: https://github.com/PXDiv/Div-Linuwu-Sense
+   License: GPL v3
+
+All derivative works maintain GPL v3 licensing as required.
